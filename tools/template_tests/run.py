@@ -147,6 +147,8 @@ signed main() {
     G.add(2, 3, 2);
     G.add(1, 3, 5);
     assert(G.work() == 3);
+    auto edges = G.get_edges();
+    assert(edges.size() == 2 && get<0>(edges[0]) == 1 && get<0>(edges[1]) == 2);
     return 0;
 }
 """,
